@@ -16,7 +16,7 @@
 // This is only a browser-side PIN.
 // It is NOT secure like a real backend login.
 
-const ADMIN_PIN = "1234";
+const ADMIN_PIN = "8823";
 
 
 const STORAGE_KEY =
@@ -26,6 +26,7 @@ const STORAGE_KEY =
 // ==========================================
 // GLOBAL DATA
 // ==========================================
+
 
 let portfolioData = null;
 
