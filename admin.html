@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="robots"
+    content="noindex,nofollow"
+  >
+
+  <title>Admin Panel | Lalan Kumar Roy</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="admin-page">
+
+
+  <!-- NAVBAR -->
+
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      LKR<span>.</span>
+    </a>
+
+    <nav>
+
+      <a href="index.html">
+        View Website
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- ADMIN AREA -->
+
+  <main class="admin-wrap">
+
+
+    <!-- LOGIN -->
+
+    <section
+      id="loginSection"
+      class="admin-card"
+    >
+
+      <p class="eyebrow">
+        ADMINISTRATION
+      </p>
+
+      <h1>
+        Portfolio Admin
+      </h1>
+
+      <p>
+        Enter your admin PIN to manage the portfolio.
+      </p>
+
+
+      <div style="max-width:420px;margin-top:25px;">
+
+        <label
+          for="adminPin"
+          style="display:block;color:#8d9ab0;font-size:.8rem;"
+        >
+          ADMIN PIN
+        </label>
+
+        <input
+          id="adminPin"
+          type="password"
+          placeholder="Enter PIN"
+          autocomplete="off"
+          style="
+            width:100%;
+            margin-top:7px;
+            padding:13px;
+            color:white;
+            background:#0b1220;
+            border:1px solid rgba(255,255,255,.1);
+            border-radius:10px;
+            outline:none;
+          "
+        >
+
+        <button
+          id="loginBtn"
+          class="btn primary"
+          style="margin-top:15px;"
+        >
+          Login
+        </button>
+
+        <p
+          id="loginMessage"
+          class="message"
+        ></p>
+
+      </div>
+
+
+      <div class="notice">
+
+        <strong>Important:</strong>
+
+        This is a GitHub Pages static admin panel.
+        Changes are stored in this browser using
+        localStorage. This is not a secure server-side
+        administration system.
+
+      </div>
+
+    </section>
+
+
+
+    <!-- DASHBOARD -->
+
+    <section
+      id="dashboard"
+      class="hidden"
+    >
+
+
+      <!-- DASHBOARD HEADER -->
+
+      <div class="admin-top">
+
+        <div>
+
+          <p class="eyebrow">
+            DASHBOARD
+          </p>
+
+          <h1>
+            Portfolio Manager
+          </h1>
+
+        </div>
+
+        <button
+          id="logoutBtn"
+          class="btn secondary"
+        >
+          Logout
+        </button>
+
+      </div>
+
+
+
+      <!-- PROFILE -->
+
+      <section class="admin-card">
+
+        <h2>
+          Profile
+        </h2>
+
+
+        <div class="form-grid">
+
+
+          <label>
+            Name
+
+            <input
+              id="profileName"
+              type="text"
+            >
+
+          </label>
+
+
+          <label>
+            Role
+
+            <input
+              id="profileRole"
+              type="text"
+            >
+
+          </label>
+
+
+          <label>
+            Company
+
+            <input
+              id="profileCompany"
+              type="text"
+            >
+
+          </label>
+
+
+          <label>
+            Location
+
+            <input
+              id="profileLocation"
+              type="text"
+            >
+
+          </label>
+
+
+          <label>
+            Phone
+
+            <input
+              id="profilePhone"
+              type="text"
+            >
+
+          </label>
+
+
+          <label>
+            Email
+
+            <input
+              id="profileEmail"
+              type="email"
+            >
+
+          </label>
+
+
+          <label style="grid-column:1/-1;">
+            Intro
+
+            <textarea
+              id="profileIntro"
+            ></textarea>
+
+          </label>
+
+
+          <label style="grid-column:1/-1;">
+            About
+
+            <textarea
+              id="profileAbout"
+              rows="6"
+            ></textarea>
+
+          </label>
+
+
+        </div>
+
+      </section>
+
+
+
+      <!-- EXPERIENCE -->
+
+      <section class="admin-card">
+
+        <div class="admin-top">
+
+          <h2>
+            Experience
+          </h2>
+
+          <button
+            id="addExperienceBtn"
+            class="small-btn"
+          >
+            + Add Experience
+          </button>
+
+        </div>
+
+
+        <div id="experienceEditor">
+        </div>
+
+      </section>
+
+
+
+      <!-- SKILLS -->
+
+      <section class="admin-card">
+
+        <div class="admin-top">
+
+          <h2>
+            Skills
+          </h2>
+
+          <button
+            id="addSkillBtn"
+            class="small-btn"
+          >
+            + Add Skill
+          </button>
+
+        </div>
+
+
+        <div id="skillsEditor">
+        </div>
+
+      </section>
+
+
+
+      <!-- ACHIEVEMENTS -->
+
+      <section class="admin-card">
+
+        <div class="admin-top">
+
+          <h2>
+            Achievements
+          </h2>
+
+          <button
+            id="addAchievementBtn"
+            class="small-btn"
+          >
+            + Add Achievement
+          </button>
+
+        </div>
+
+
+        <div id="achievementEditor">
+        </div>
+
+      </section>
+
+
+
+      <!-- ACTIONS -->
+
+      <section class="admin-card">
+
+        <h2>
+          Save & Backup
+        </h2>
+
+        <p>
+          Save your changes to this browser or
+          export your portfolio data as a backup.
+        </p>
+
+
+        <div class="admin-actions">
+
+          <button
+            id="saveBtn"
+            class="btn primary"
+          >
+            💾 Save Changes
+          </button>
+
+
+          <button
+            id="exportBtn"
+            class="btn secondary"
+          >
+            📥 Export Data
+          </button>
+
+
+          <label class="btn secondary file-btn">
+
+            📤 Import Data
+
+            <input
+              id="importFile"
+              type="file"
+              accept=".json,application/json"
+            >
+
+          </label>
+
+
+          <button
+            id="resetBtn"
+            class="btn secondary danger"
+          >
+            ↺ Reset Defaults
+          </button>
+
+        </div>
+
+
+        <p
+          id="saveMessage"
+          class="message"
+        ></p>
+
+
+        <div class="notice">
+
+          <strong>GitHub Pages limitation:</strong>
+
+          Saving here changes the portfolio only
+          in the browser/device where you make the change.
+          It does not modify your GitHub repository.
+
+          <br><br>
+
+          For a real multi-device admin system,
+          you would need a database and server/backend.
+
+        </div>
+
+      </section>
+
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ADMIN JAVASCRIPT -->
+
+  <script src="data.js"></script>
+
+  <script src="admin.js"></script>
+
+
+</body>
+
+</html>

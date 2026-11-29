@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Professional portfolio of Lalan Kumar Roy, Store Manager at Reliance SMART, Lake Mall, Kolkata.">
+
+  <title>Lalan Kumar Roy | Store Manager</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="#home" class="logo">
+      LKR<span>.</span>
+    </a>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="menuBtn" class="menu-btn">
+      ☰
+    </button>
+
+  </header>
+
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          RETAIL LEADERSHIP • KOLKATA
+        </p>
+
+        <h1 id="heroName">
+          Lalan Kumar Roy
+        </h1>
+
+        <h2 id="heroRole">
+          Store Manager — Reliance SMART
+        </h2>
+
+        <p id="heroIntro">
+          Professional retail leader focused on store operations,
+          team performance, customer experience and business growth
+          at Lake Mall.
+        </p>
+
+        <div class="buttons">
+
+          <a href="#contact" class="btn primary">
+            Contact Me
+          </a>
+
+          <a href="#experience" class="btn secondary">
+            View Experience
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- PROFILE CARD -->
+      <div class="profile-card">
+
+        <div class="avatar" id="avatar">
+          LK
+        </div>
+
+        <div class="status">
+          <span></span>
+          Currently at Reliance SMART
+        </div>
+
+        <div class="stats">
+
+          <div>
+            <strong id="experienceCount">
+              01+
+            </strong>
+
+            <small>
+              Experience
+            </small>
+          </div>
+
+          <div>
+            <strong id="skillCount">
+              06+
+            </strong>
+
+            <small>
+              Core Skills
+            </small>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+
+      <div class="section-title">
+        <span>01</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="glass-card">
+
+          <p id="aboutText">
+            I am Lalan Kumar Roy, working as a Store Manager
+            at Reliance SMART, Lake Mall, Kolkata. I focus on
+            efficient store operations, team leadership,
+            customer satisfaction, merchandising standards
+            and achieving business targets.
+          </p>
+
+        </div>
+
+
+        <div class="facts">
+
+          <div>
+            <span>ROLE</span>
+            <strong id="factRole">
+              Store Manager
+            </strong>
+          </div>
+
+          <div>
+            <span>COMPANY</span>
+            <strong id="factCompany">
+              Reliance SMART
+            </strong>
+          </div>
+
+          <div>
+            <span>LOCATION</span>
+            <strong id="factLocation">
+              Lake Mall, Kolkata
+            </strong>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+
+      <div class="section-title">
+        <span>02</span>
+        <h2>Experience</h2>
+      </div>
+
+      <div id="experienceList" class="timeline">
+        <!-- Experience loaded from data.js -->
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+
+      <div class="section-title">
+        <span>03</span>
+        <h2>Core Skills</h2>
+      </div>
+
+      <div id="skillsList" class="skills-grid">
+        <!-- Skills loaded from data.js -->
+      </div>
+
+    </section>
+
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+
+      <div class="section-title">
+        <span>04</span>
+        <h2>Achievements</h2>
+      </div>
+
+      <div id="achievementList" class="achievement-grid">
+        <!-- Achievements loaded from data.js -->
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+
+      <div class="contact-card">
+
+        <p class="eyebrow">
+          LET'S CONNECT
+        </p>
+
+        <h2>
+          Professional collaboration starts here.
+        </h2>
+
+        <p>
+          For professional opportunities, retail discussions
+          or collaboration, use the contact details below.
+        </p>
+
+        <div class="buttons">
+
+          <a id="phoneLink"
+             href="#"
+             class="btn primary">
+            📞 Call
+          </a>
+
+          <a id="emailLink"
+             href="#"
+             class="btn secondary">
+            ✉ Email
+          </a>
+
+        </div>
+
+        <div class="contact-details">
+
+          <span id="phoneText"></span>
+
+          <span id="emailText"></span>
+
+          <span id="addressText"></span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <span>
+      © <span id="year"></span>
+      Lalan Kumar Roy
+    </span>
+
+    <a href="admin.html">
+      Admin
+    </a>
+
+  </footer>
+
+
+  <!-- DATA + JAVASCRIPT -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
